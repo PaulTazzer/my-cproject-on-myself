@@ -1,0 +1,248 @@
+/* --- 1. Global Resets and Variables --- */
+:root {
+    --primary-color: #0077b6; /* A clean blue for links/CTAs */
+    --text-color: #333;
+    --background-color: #f4f4f9; /* Light, off-white background */
+    --light-gray: #ccc;
+    --font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: var(--font-family);
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--background-color);
+    padding-top: 60px; /* Space for the fixed header */
+}
+
+/* --- 2. Typography & Headings --- */
+h1, h2, h3, h4 {
+    color: var(--primary-color);
+    margin-bottom: 0.5em;
+    line-height: 1.2;
+}
+
+h2 {
+    font-size: 2.2em;
+}
+
+p {
+    margin-bottom: 1em;
+}
+
+/* --- 3. Header and Navigation --- */
+header {
+    background: #fff;
+    color: var(--text-color);
+    padding: 0.5px 2%;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    position: fixed; /* Makes the navigation stick to the top */
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+nav h1 a {
+    font-size: 1.3em;
+    text-decoration: none;
+    color: var(--text-color);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: var(--text-color);
+    padding: 10px 15px;
+    display: block;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: var(--primary-color);
+}
+
+/* --- 4. Main Content Layout --- */
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+section {
+    background: #fff;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+/* --- 5. Homepage (Hero Section) Styles --- */
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.profile-photo {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%; /* Makes it a circle */
+    object-fit: cover;
+    margin-bottom: 20px;
+    border: 4px solid var(--primary-color);
+}
+
+/* Call to Action Button */
+.cta-button {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: #fff;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 20px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.cta-button:hover {
+    background-color: #005f99; /* Darker blue on hover */
+}
+
+/* --- 6. Project & Journey Page Styles --- */
+.project-list .project {
+    border: 1px solid var(--light-gray);
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+}
+
+.project-visual {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 15px 0;
+    border-radius: 4px;
+}
+
+.project-link {
+    display: inline-block;
+    margin-top: 10px;
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+/* Info Grid (for Journey Page) */
+.info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+/* --- 7. Footer --- */
+footer {
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid var(--light-gray);
+    margin-top: 40px;
+    background-color: #fff;
+    font-size: 0.9em;
+    color: #666;
+}
+
+/* --- 8. Contact Page Styles --- */
+.connect-links ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.connect-links li {
+    margin-bottom: 10px;
+}
+
+.response-note {
+    font-style: italic;
+    color: #666;
+    margin-top: 20px;
+}
+
+
+/* --- 9. Mobile Responsiveness (Critical for a modern site) --- */
+@media (max-width: 600px) {
+    /* Adjust navigation for smaller screens */
+    nav {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    nav h1 {
+        margin-bottom: 10px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    nav ul li a {
+        padding: 8px 0;
+        border-top: 1px solid var(--light-gray);
+    }
+    
+    /* Adjust hero text size */
+    .hero h2 {
+        font-size: 1.6em;
+    }
+    
+    /* Make info grid vertical on mobile */
+    .info-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:Arial, sans-serif;line-height:1.6;background:#f9f9f9;color:#333;}
+header{background:white;color:#fff;text-align:center;padding:5px;}
+nav ul{list-style:none;display:flex;justify-content:center;flex-wrap:wrap;}
+nav li{margin:10px;}
+nav a{color:#fff;text-decoration:none;font-weight:bold;}
+main{max-width:1200px;margin:20px auto;padding:0 15px;}
+footer{background:#222;color:#fff;text-align:center;padding:15px;margin-top:30px;}
+@media(max-width:992px){nav ul{flex-direction:column;align-items:center;}}
+@media(max-width:600px){
+  header{padding:10px;position:static;}
+  main{padding:10px;}
+  nav li{margin:5px 0;}
+}
+
+a {
+  text-decoration-line: underline;
+  color: #007bff;
+  text-decoration-style: none;
+  text-decoration-thickness: 0.9px;
+}
+
